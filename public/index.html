@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2ec">
+    <title>Sum — Simple Calculator</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <main class="workspace">
+      <header class="intro">
+        <div class="eyebrow"><span class="mark" aria-hidden="true">+</span> EVERYDAY TOOLS</div>
+        <h1>Calculator<span>.</span></h1>
+        <p>Simple math, right when you need it.</p>
+      </header>
+      <section class="calculator" aria-label="Calculator">
+        <div class="screen">
+          <div id="expression" class="expression" aria-hidden="true"></div>
+          <output id="display" aria-label="Calculator display">0</output>
+        </div>
+        <div class="keypad">
+          <button class="utility" type="button" data-key="Escape" aria-label="Clear all">AC</button>
+          <button class="utility" type="button" data-key="sign" aria-label="Change sign">±</button>
+          <button class="utility" type="button" data-key="%" aria-label="Percent">%</button>
+          <button class="operator" type="button" data-key="/" aria-label="Divide">÷</button>
+          <button type="button" data-key="7">7</button>
+          <button type="button" data-key="8">8</button>
+          <button type="button" data-key="9">9</button>
+          <button class="operator" type="button" data-key="*" aria-label="Multiply">×</button>
+          <button type="button" data-key="4">4</button>
+          <button type="button" data-key="5">5</button>
+          <button type="button" data-key="6">6</button>
+          <button class="operator" type="button" data-key="-" aria-label="Subtract">−</button>
+          <button type="button" data-key="1">1</button>
+          <button type="button" data-key="2">2</button>
+          <button type="button" data-key="3">3</button>
+          <button class="operator" type="button" data-key="+" aria-label="Add">+</button>
+          <button class="zero" type="button" data-key="0">0</button>
+          <button type="button" data-key="." aria-label="Decimal point">.</button>
+          <button class="equals" type="button" data-key="=" aria-label="Equals">=</button>
+        </div>
+      </section>
+      <p class="hint">Keyboard ready <span aria-hidden="true">·</span> <kbd>Enter</kbd> to solve <span aria-hidden="true">·</span> <kbd>Esc</kbd> to clear</p>
+    </main>
+  </body>
+</html>
