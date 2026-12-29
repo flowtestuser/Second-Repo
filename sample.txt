@@ -1,0 +1,3 @@
+Name: Sample project
+Description: A small example of a plain-text file.
+Status: Ready
