@@ -1,0 +1,7 @@
+.git
+.revolte
+.skills
+node_modules
+**/.env
+**/.env.*
+**/.envrc
